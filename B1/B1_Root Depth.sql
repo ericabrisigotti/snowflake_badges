@@ -1,0 +1,44 @@
+
+CREATE OR REPLACE TABLE GARDEN_PLANTS.VEGGIES.ROOT_DEPTH (
+    ROOT_DEPTH_ID NUMBER(1),
+    ROOT_DEPTH_CODE TEXT(1),
+    ROOT_DEPTH_NAME TEXT(7),
+    UNIT_OF_MEASURE TEXT(2),
+    RANGE_MIN NUMBER(2),
+    RANGE_MAX NUMBER(2)
+);
+
+
+INSERT INTO GARDEN_PLANTS.VEGGIES.ROOT_DEPTH
+VALUES (
+    1,
+    'S',
+    'Shallow',
+    'cm',
+    30,
+    45
+);
+
+
+INSERT INTO GARDEN_PLANTS.VEGGIES.ROOT_DEPTH 
+    (ROOT_DEPTH_ID, ROOT_DEPTH_CODE, ROOT_DEPTH_NAME, UNIT_OF_MEASURE, RANGE_MIN, RANGE_MAX)
+VALUES 
+    (2,             'M',             'Medium',       'cm',            45,        60),
+    (3,             'D',             'Deep',         'cm',            60,        90)
+;
+
+
+SELECT * FROM GARDEN_PLANTS.VEGGIES.ROOT_DEPTH;
+
+
+-- lesson 8
+
+create or replace TABLE FLOWER_DETAILS (
+	PLANT_NAME VARCHAR(25),
+	ROOT_DEPTH_CODE VARCHAR(1)
+);
+
+create or replace TABLE GARDEN_PLANTS.FRUITS.FRUIT_DETAILS (
+	PLANT_NAME VARCHAR(25),
+	ROOT_DEPTH_CODE VARCHAR(1)
+);
